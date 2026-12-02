@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class gradecalculator {
     //function to calculate the grade
+    //here the parameters are int grade 
     public static int PrintGrade(int grade){
         if(grade >= 90 && grade<=100){
             System.out.println("the grade of a student is A");
@@ -26,6 +27,7 @@ public class gradecalculator {
         System.out.println("enter the grade value");
         int grade = sc.nextInt();
         //function call
+        //here the values are going during the function call is called arguement 
 PrintGrade(grade);
 
     }
