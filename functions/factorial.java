@@ -1,5 +1,7 @@
 package functions;
 
+import java.util.Scanner;
+
 public class factorial {
     //function to print the factorial
     public static int Factorial(int x){
@@ -10,7 +12,9 @@ public class factorial {
         return fact;
     }
     public static void main(String args[]){
-        int x=3;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter the value : ");
+        int x=sc.nextInt();
         //function call
         System.out.println(Factorial(x));
     }
