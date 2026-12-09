@@ -24,7 +24,7 @@ public class Diamond{
             for(int j =1;j<=n-i;j++){
                 System.out.print(" ");
             }
-            //second inner loop for stars
+            //second inner loop for stars //anothr logic no need of thirdninner loop  (2*i)-1;
             for(int j=1;j<=i;j++){
                 System.out.print("*");
             }
@@ -36,9 +36,37 @@ public class Diamond{
         }
     
     }
+
+    //another approce for solving the diamond pattern no using of third loop 
+    public static void Another_diamond(int n){
+        //outer loop 
+        for(int i=1;i<=n;i++){
+            //first inner loop
+            for(int j =1;j<=n-i;j++){
+                System.out.print(" ");
+            }
+            //second inner loop 
+            for(int j=1;j<=(2*i)-1;j++){
+                System.out.print("*");
+            }
+            System.out.println(" ");
+        }
+          for(int i=n;i>=1;i--){
+            //first inner loop
+            for(int j =1;j<=n-i;j++){
+                System.out.print(" ");
+            }
+            //second inner loop 
+            for(int j=1;j<=(2*i)-1;j++){
+                System.out.print("*");
+            }
+            System.out.println(" ");
+        }
+    }
     public static void main(String args[]){
         //function call 
-        Print_diamond(4);
+        // Print_diamond(4);
+        Another_diamond(4); //perfect bhai sahab got it 
 
     }
 }
