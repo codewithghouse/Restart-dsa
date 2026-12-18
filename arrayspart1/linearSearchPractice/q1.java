@@ -1,5 +1,10 @@
 
+//Q1. Number hai ya nahi? 🟢
 
+// isPresent(arr, target) likho jo true ya false return kare.
+
+// arr = {4, 8, 2, 9}, target = 2   →  true
+// arr = {4, 8, 2, 9}, target = 5   →  false
 public class q1 {
     //function to print the target value based on boolean format 
     public static boolean isPresent(int array[] , int target){
