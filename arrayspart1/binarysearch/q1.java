@@ -18,12 +18,11 @@ public class q1{
     }
 
 
-    //time complexity == o(nlogn );
-    //space complexity == o(1);
+  
     public static void main(String args[]){
      int array[]={-1, 0, 3, 5, 9, 12};
      int target=12;
      //function call 
-    System.err.println( Binary_search(array, target));;
+    System.out.println( Binary_search(array, target));
     }
 }
